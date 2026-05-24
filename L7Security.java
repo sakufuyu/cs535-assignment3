@@ -3,7 +3,7 @@ import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
 import java.util.Base64;
 
-public class Hello {
+public class L7Security {
     public static void main (String[] args) throws Exception {
         String message = "My credit card number is: 1234-5678-91011";
 
